@@ -1,2 +1,5 @@
 # Can-AI-Build-Chess
 The AIs I'm benchmarking are Claude, ChatGPT, Gemini, DeepSeek, and Grok.
+
+Here's the prompt:
+"Can you make me a chess website with HTML, CSS and JS in the same index.html file. Make no mistakes and ensure everything is fully interactable. Could you make the UI look modern and professional? Implement all chess rules correctly, including castling, en passant, and pawn promotion. Could you add an AI opponent with different difficulty levels: Easy, Medium, Hard and Very Difficult? Make the Very Difficult option as strong as possible, ideally Stockfish level. Add a Play As option with White, Black and Random. Could you also add move history, undo, restart, board flipping, arrows, square highlighting, legal move highlighting and premoves? Add customizable timers and sound effects too. Make sure I can cancel the "Promote pawn to" UI if I accidentally open it and decide I don't want to promote. Add any other cool features you think would improve the experience. As I am lazy, I do not want to change lines in the file one by one, so give me the entire index.html file once you're done with it."
